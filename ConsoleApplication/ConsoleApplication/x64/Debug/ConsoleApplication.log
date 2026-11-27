@@ -1,0 +1,3 @@
+﻿  ConsoleApplication.cpp
+C:\Users\Student\Documents\GitHub\IMAA\Губанов\ConsoleApplication\ConsoleApplication\ConsoleApplication.cpp(378,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  ConsoleApplication.vcxproj -> C:\Users\Student\Documents\GitHub\IMAA\Губанов\ConsoleApplication\x64\Debug\ConsoleApplication.exe
